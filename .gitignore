@@ -1,0 +1,25 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Generated audit artifacts
+qa-screenshots/
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# Secrets / local config
+.env
+.env.*
+local.properties
+*.p12
+*.pem
+*.key
+
+# Build output
+build/
+.gradle/
+node_modules/

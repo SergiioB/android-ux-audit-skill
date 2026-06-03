@@ -1,0 +1,7 @@
+display_name: Android UX Audit
+short_description: Build, install, navigate, screenshot, and code-map Android UX findings.
+default_prompt: >-
+  Use android-ux-audit to run a full emulator-based UX review of this Android app,
+  capture screenshots, check logs, and produce a code-mapped Markdown report.
+icon: smartphone
+brand_color: "#2D9CDB"
